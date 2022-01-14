@@ -1,1 +1,4 @@
-Welcome to the web3.storage wiki!
+Welcome to the IndyVerse web3.storage wiki!
+
+
+dev notes
